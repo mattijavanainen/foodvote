@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-27",
-  "updated": "2026-11-27T14:49:19.191Z",
+  "date": "2026-11-30",
+  "updated": "2026-11-30T16:41:17.251Z",
   "restaurants": {
     "reaktori": {
       "sections": [
@@ -9,26 +9,30 @@
           "price": "",
           "items": [
             {
-              "name": "Carrot and quinoa rissoles 6pc/portion, extra 0,50€/pc",
-              "diets": "*, G, ILM, L, M, Veg"
+              "name": "Italian vegetable rissoles 8pc/portion, extra 0,50€/pc",
+              "diets": "*, A, G, ILM, L, M, Veg, VS"
             },
             {
-              "name": "Roasted potatoes",
-              "diets": "*, G, ILM, L, M, Veg"
+              "name": "Pestorosso yoghurt (vegan sauce available)",
+              "diets": "A, G, VL, VS"
             },
             {
-              "name": "Harissa flavoured yoghurt (vegan sauce available)",
-              "diets": "A, G, ILM, L"
+              "name": "Mashed potatoes (vegan option is rice)",
+              "diets": "*, A, G, ILM, L"
             }
           ]
         },
         {
-          "title": "So Vegan Soup.",
+          "title": "So Green Soup.",
           "price": "",
           "items": [
             {
-              "name": "Forest mushroom soup",
-              "diets": "A, G, ILM, L, M, Veg"
+              "name": "Spinach soup",
+              "diets": "*, A, ILM, L"
+            },
+            {
+              "name": "Boiled egg 1pc/soup lunch",
+              "diets": "A, G, ILM, L, M"
             }
           ]
         },
@@ -37,8 +41,22 @@
           "price": "",
           "items": [
             {
-              "name": "Salad cheese",
-              "diets": "A, G, L"
+              "name": "Tuna",
+              "diets": "A, G, L, M"
+            }
+          ]
+        },
+        {
+          "title": "So Good.",
+          "price": "",
+          "items": [
+            {
+              "name": "Rice",
+              "diets": "*, G, L, M, Veg"
+            },
+            {
+              "name": "Chicken Tikka Masala",
+              "diets": "*, A, G, L, VS"
             }
           ]
         },
@@ -53,12 +71,30 @@
           ]
         },
         {
+          "title": "So Tasty.",
+          "price": "",
+          "items": [
+            {
+              "name": "Crispy fish fingers 6pc/portion, extra 0,50€/pc",
+              "diets": "*, A, L, M"
+            },
+            {
+              "name": "Tartar yoghurt",
+              "diets": "*, A, G, L"
+            },
+            {
+              "name": "Mashed potatoes",
+              "diets": "*, A, G, ILM, L"
+            }
+          ]
+        },
+        {
           "title": "So Sweet.",
           "price": "1.15",
           "items": [
             {
-              "name": "Banana curd dessert",
-              "diets": "A, G, L"
+              "name": "Banoffee Cheesecake Mousse",
+              "diets": "A, L"
             }
           ]
         },
@@ -67,8 +103,20 @@
           "price": "",
           "items": [
             {
-              "name": "Pan pizza with BBQ chicken and feta cheese",
+              "name": "Chicken Kyiv",
               "diets": "A, L, VS"
+            },
+            {
+              "name": "Pestorosso yoghurt",
+              "diets": "A, G, VL, VS"
+            },
+            {
+              "name": "Warm potato salad and pickled red onion",
+              "diets": "G, L, M, Veg"
+            },
+            {
+              "name": "Vegetables of the season",
+              "diets": "G, L, M, Veg"
             }
           ]
         },
@@ -77,8 +125,8 @@
           "price": "",
           "items": [
             {
-              "name": "Niçoise tuna salad",
-              "diets": "A, G, L, M, VS"
+              "name": "Goat cheese salad",
+              "diets": "A, G, ILM, VL"
             }
           ]
         },
@@ -87,8 +135,8 @@
           "price": "",
           "items": [
             {
-              "name": "Pan bread Guacamole & vöner bacon",
-              "diets": "A, L, M, Veg"
+              "name": "Cheese pan pizza, pear & cashew nuts",
+              "diets": "A, L"
             }
           ]
         }
@@ -101,7 +149,17 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Baked Potato with BBQ-Seasoned Tofu Filling",
+              "name": "Vegetable curry with chickpeas ja rice",
+              "diets": "G, M"
+            }
+          ]
+        },
+        {
+          "title": "Lounas Uni 1",
+          "price": "3,10 € / 6,60 € / 9,60 €",
+          "items": [
+            {
+              "name": "Kebab in tomato sauce with rice",
               "diets": "G, M"
             }
           ]
@@ -111,8 +169,8 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Chicken Tikka Masala with basmati rice",
-              "diets": "G, L"
+              "name": "Chicken nuggets (7 pcs per serving, extra 4pcs./€1), curry mayonnaise, and roasted potatoes",
+              "diets": "M"
             }
           ]
         },
@@ -121,27 +179,27 @@
           "price": "3,10 € / 6,60 € / 8,50 €",
           "items": [
             {
-              "name": "Carrot purée soup and 2 × napas",
+              "name": "Roasted pepper soup and 2 × napas",
               "diets": "G, M"
             }
           ]
         },
         {
-          "title": "Lautasannos 1 Uni",
-          "price": "5,90 € / 8,80 € / 10,40 €",
+          "title": "Lounaspatonki",
+          "price": "3,10 € / 5,50 €",
           "items": [
             {
-              "name": "Korea Burger and potato wedges",
+              "name": "Chicken-Bacon or BBQ-tofu baguette from Bitti",
               "diets": "M"
             }
           ]
         },
         {
-          "title": "Lautasannos 2 Uni",
-          "price": "5,90 € / 8,80 € / 10,40 €",
+          "title": "Lounassalaatti",
+          "price": "3,10 € / 5,90 €",
           "items": [
             {
-              "name": "Chicken Gyros with potato wedges",
+              "name": "Falafel salad from Bitti",
               "diets": "G, M"
             }
           ]
@@ -151,8 +209,8 @@
           "price": "1,30 €",
           "items": [
             {
-              "name": "Raspberry-Liquorice Layered Dessert",
-              "diets": "L"
+              "name": "Mint chocolate mousse",
+              "diets": "G, L"
             }
           ]
         }
