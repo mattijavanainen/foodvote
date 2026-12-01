@@ -1,38 +1,30 @@
 {
-  "date": "2026-11-30",
-  "updated": "2026-11-30T16:41:17.251Z",
+  "date": "2026-12-02",
+  "updated": "2026-12-01T23:36:00.091Z",
   "restaurants": {
     "reaktori": {
       "sections": [
         {
-          "title": "So Green.",
+          "title": "So Vegan.",
           "price": "",
           "items": [
             {
-              "name": "Italian vegetable rissoles 8pc/portion, extra 0,50€/pc",
+              "name": "Tofu, vegetables and nuts -Tahu goreng Indonesia",
               "diets": "*, A, G, ILM, L, M, Veg, VS"
             },
             {
-              "name": "Pestorosso yoghurt (vegan sauce available)",
-              "diets": "A, G, VL, VS"
-            },
-            {
-              "name": "Mashed potatoes (vegan option is rice)",
-              "diets": "*, A, G, ILM, L"
+              "name": "Rice",
+              "diets": "*, G, L, M, Veg"
             }
           ]
         },
         {
-          "title": "So Green Soup.",
+          "title": "So Vegan Soup.",
           "price": "",
           "items": [
             {
-              "name": "Spinach soup",
-              "diets": "*, A, ILM, L"
-            },
-            {
-              "name": "Boiled egg 1pc/soup lunch",
-              "diets": "A, G, ILM, L, M"
+              "name": "Lentil and chick pea soup Berkoukeh",
+              "diets": "*, A, ILM, L, M, Veg"
             }
           ]
         },
@@ -41,22 +33,8 @@
           "price": "",
           "items": [
             {
-              "name": "Tuna",
+              "name": "Hot-smoked rainbow trout",
               "diets": "A, G, L, M"
-            }
-          ]
-        },
-        {
-          "title": "So Good.",
-          "price": "",
-          "items": [
-            {
-              "name": "Rice",
-              "diets": "*, G, L, M, Veg"
-            },
-            {
-              "name": "Chicken Tikka Masala",
-              "diets": "*, A, G, L, VS"
             }
           ]
         },
@@ -65,8 +43,12 @@
           "price": "",
           "items": [
             {
-              "name": "Tuna and leaf spinach lasagnette",
-              "diets": "*, A, L, VS"
+              "name": "Saithe in sour cream sauce",
+              "diets": "*, A, G, L"
+            },
+            {
+              "name": "Roasted potatoes",
+              "diets": "*, G, ILM, L, M, Veg"
             }
           ]
         },
@@ -75,16 +57,16 @@
           "price": "",
           "items": [
             {
-              "name": "Crispy fish fingers 6pc/portion, extra 0,50€/pc",
-              "diets": "*, A, L, M"
+              "name": "Chicken nuggets",
+              "diets": "A, L, M"
             },
             {
-              "name": "Tartar yoghurt",
-              "diets": "*, A, G, L"
+              "name": "Curry mayonnaise",
+              "diets": "A, G, L, M"
             },
             {
-              "name": "Mashed potatoes",
-              "diets": "*, A, G, ILM, L"
+              "name": "Roasted potatoes",
+              "diets": "*, G, ILM, L, M, Veg"
             }
           ]
         },
@@ -93,8 +75,8 @@
           "price": "1.15",
           "items": [
             {
-              "name": "Banoffee Cheesecake Mousse",
-              "diets": "A, L"
+              "name": "Liquorice curd",
+              "diets": "A, G, L"
             }
           ]
         },
@@ -103,20 +85,16 @@
           "price": "",
           "items": [
             {
-              "name": "Chicken Kyiv",
+              "name": "Country potato chips",
+              "diets": "G, L, M, Veg"
+            },
+            {
+              "name": "Briossi BRG Spicy Pulled Pork",
               "diets": "A, L, VS"
             },
             {
-              "name": "Pestorosso yoghurt",
-              "diets": "A, G, VL, VS"
-            },
-            {
-              "name": "Warm potato salad and pickled red onion",
-              "diets": "G, L, M, Veg"
-            },
-            {
-              "name": "Vegetables of the season",
-              "diets": "G, L, M, Veg"
+              "name": "BBQ mayonnaise",
+              "diets": "A, G, L, M, VS"
             }
           ]
         },
@@ -125,8 +103,24 @@
           "price": "",
           "items": [
             {
-              "name": "Goat cheese salad",
-              "diets": "A, G, ILM, VL"
+              "name": "Apricot chutney",
+              "diets": "G, L, M, Veg"
+            },
+            {
+              "name": "Avocado and mango salad",
+              "diets": "A, G, L, M, Veg"
+            },
+            {
+              "name": "Marinated red onion",
+              "diets": "G, L, M, Veg"
+            },
+            {
+              "name": "Salmon roasted in sesame",
+              "diets": "A, G, L, M"
+            },
+            {
+              "name": "Iceberg lettuce and zucchini salad",
+              "diets": "G, L, M, Veg"
             }
           ]
         },
@@ -135,8 +129,8 @@
           "price": "",
           "items": [
             {
-              "name": "Cheese pan pizza, pear & cashew nuts",
-              "diets": "A, L"
+              "name": "Chicken Banh Mi",
+              "diets": "A, L, VS"
             }
           ]
         }
@@ -149,7 +143,7 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Vegetable curry with chickpeas ja rice",
+              "name": "Pähkinä-Tofuwokkia ja riisiä",
               "diets": "G, M"
             }
           ]
@@ -159,8 +153,8 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Kebab in tomato sauce with rice",
-              "diets": "G, M"
+              "name": "Tonnikala lasagnettea",
+              "diets": "L"
             }
           ]
         },
@@ -169,8 +163,8 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Chicken nuggets (7 pcs per serving, extra 4pcs./€1), curry mayonnaise, and roasted potatoes",
-              "diets": "M"
+              "name": "Jauhelihakebakoita (4kpl/ pc /ann), SweetSpicy majoneesia ja Valkosipuliperunoita",
+              "diets": ""
             }
           ]
         },
@@ -179,18 +173,18 @@
           "price": "3,10 € / 6,60 € / 8,50 €",
           "items": [
             {
-              "name": "Roasted pepper soup and 2 × napas",
+              "name": "Bataattisosekeittoa",
               "diets": "G, M"
             }
           ]
         },
         {
-          "title": "Lounaspatonki",
-          "price": "3,10 € / 5,50 €",
+          "title": "Napas",
+          "price": "0,50 €",
           "items": [
             {
-              "name": "Chicken-Bacon or BBQ-tofu baguette from Bitti",
-              "diets": "M"
+              "name": "Napas",
+              "diets": "G, M"
             }
           ]
         },
@@ -199,7 +193,27 @@
           "price": "3,10 € / 5,90 €",
           "items": [
             {
-              "name": "Falafel salad from Bitti",
+              "name": "Caesar-salaattia ja vuustoa Bitistä",
+              "diets": "L"
+            }
+          ]
+        },
+        {
+          "title": "Lautasannos 1 Uni",
+          "price": "5,90 € / 8,80 € / 10,40 €",
+          "items": [
+            {
+              "name": "Juustoburger ja Lohkoperunoita",
+              "diets": ""
+            }
+          ]
+        },
+        {
+          "title": "Lautasannos 2 Uni",
+          "price": "5,90 € / 8,80 € / 10,40 €",
+          "items": [
+            {
+              "name": "Lohi Poke Bowl",
               "diets": "G, M"
             }
           ]
@@ -209,7 +223,27 @@
           "price": "1,30 €",
           "items": [
             {
-              "name": "Mint chocolate mousse",
+              "name": "Puolukka-kinuskirahkaa",
+              "diets": "G"
+            }
+          ]
+        },
+        {
+          "title": "Lounaspatonki",
+          "price": "3,10 € / 5,50 €",
+          "items": [
+            {
+              "name": "Lounaspatonki Curry-broiler Bitistä",
+              "diets": "G, M"
+            }
+          ]
+        },
+        {
+          "title": "Lisäke",
+          "price": "",
+          "items": [
+            {
+              "name": "Riisipuuroa Hottiksesta",
               "diets": "G, L"
             }
           ]
