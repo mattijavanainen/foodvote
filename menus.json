@@ -1,46 +1,20 @@
 {
   "date": "2026-12-04",
-  "updated": "2026-12-04T05:48:14.950Z",
+  "updated": "2026-12-04T15:45:02.777Z",
   "restaurants": {
     "reaktori": {
       "sections": [
-        {
-          "title": "Greek theme lunch",
-          "price": "",
-          "items": [
-            {
-              "name": "Swede casserole",
-              "diets": "A, G, L"
-            },
-            {
-              "name": "Sweetened potato casserole",
-              "diets": "A, L"
-            },
-            {
-              "name": "Carrot casserole",
-              "diets": "A, G, L"
-            },
-            {
-              "name": "Christmas ham",
-              "diets": "G, L, M"
-            },
-            {
-              "name": "Plum and ginger bread quark dessert",
-              "diets": "A, L"
-            }
-          ]
-        },
         {
           "title": "So Green.",
           "price": "",
           "items": [
             {
-              "name": "Vegetable sticks",
-              "diets": "*, G, L, M, Veg"
+              "name": "Sweet potato and coconut curry",
+              "diets": "*, A, ILM, L, M, Veg, VS"
             },
             {
-              "name": "Harissa yoghurt",
-              "diets": "*, A, G, L"
+              "name": "Roasted potatoes",
+              "diets": "G, L, M, Veg"
             }
           ]
         },
@@ -59,8 +33,42 @@
           "price": "",
           "items": [
             {
-              "name": "Hot-smoked rainbow trout",
-              "diets": "A, G, L, M"
+              "name": "Salad cheese",
+              "diets": "A, G, L"
+            }
+          ]
+        },
+        {
+          "title": "So Hungry.",
+          "price": "",
+          "items": [
+            {
+              "name": "Christmas ham 1pile/portion, extra 3€/pile",
+              "diets": "G, L, M"
+            },
+            {
+              "name": "Roasted potatoes",
+              "diets": "G, L, M, Veg"
+            }
+          ]
+        },
+        {
+          "title": "So Good.",
+          "price": "",
+          "items": [
+            {
+              "name": "Italian minced meat and cappeli pasta",
+              "diets": "*, A, L, VS"
+            }
+          ]
+        },
+        {
+          "title": "So Tasty.",
+          "price": "",
+          "items": [
+            {
+              "name": "Chiken nugets 7pc/portion, extra 0,70€/pc",
+              "diets": "A, L, M"
             }
           ]
         },
@@ -121,7 +129,7 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Salmon fish cakes (8 pcs/portion, extra €0.50 each), dill sour cream sauce, and potatoes",
+              "name": "Salmon fish cakes (8 pcs/portion, extra €0.50 each), sauce and potatoes",
               "diets": "G, L"
             }
           ]
@@ -132,7 +140,7 @@
           "items": [
             {
               "name": "Chicken, potato and nacho bake",
-              "diets": "L"
+              "diets": "G, L"
             }
           ]
         },
@@ -141,7 +149,7 @@
           "price": "3,10 € / 6,60 € / 8,50 €",
           "items": [
             {
-              "name": "Creamy parsnip soup and 2 × napas",
+              "name": "Broccoli soup and 2 × napas",
               "diets": "G, M"
             }
           ]
@@ -161,7 +169,7 @@
           "price": "5,90 € / 8,80 € / 10,40 €",
           "items": [
             {
-              "name": "Burger and French fries",
+              "name": "Halloumi Burger and French fries",
               "diets": "L"
             }
           ]
@@ -181,7 +189,7 @@
           "price": "3,10 € / 5,50 €",
           "items": [
             {
-              "name": "Lounaspatonki kinkku-meetwursti Bitistä",
+              "name": "Feta-Tzatziki or Sweet Chili Tofu baguette from Bitti",
               "diets": "M"
             }
           ]
@@ -193,16 +201,6 @@
             {
               "name": "Smoked salmon salad from Bitti",
               "diets": "G, M"
-            }
-          ]
-        },
-        {
-          "title": "Jälkiruoka",
-          "price": "1,30 €",
-          "items": [
-            {
-              "name": "Omenapiirakkaa ja vaniljakastiketta",
-              "diets": "L"
             }
           ]
         }
