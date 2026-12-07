@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-04",
-  "updated": "2026-12-04T15:45:02.777Z",
+  "date": "2026-12-07",
+  "updated": "2026-12-07T16:45:34.789Z",
   "restaurants": {
     "reaktori": {
       "sections": [
         {
-          "title": "So Green.",
+          "title": "So Vegan.",
           "price": "",
           "items": [
             {
-              "name": "Sweet potato and coconut curry",
-              "diets": "*, A, ILM, L, M, Veg, VS"
+              "name": "Rich-flavoured broad bean - Broad Bean Tikka Masala",
+              "diets": "*, A, G, L, M, Veg, VS"
             },
             {
-              "name": "Roasted potatoes",
-              "diets": "G, L, M, Veg"
+              "name": "Rice",
+              "diets": "*, G, L, M, Veg"
             }
           ]
         },
@@ -23,7 +23,7 @@
           "price": "",
           "items": [
             {
-              "name": "Herb and carrot puree soup",
+              "name": "Pureed cauliflower and carrot soup",
               "diets": "*, A, G, ILM, L, M, Veg"
             }
           ]
@@ -33,22 +33,8 @@
           "price": "",
           "items": [
             {
-              "name": "Salad cheese",
-              "diets": "A, G, L"
-            }
-          ]
-        },
-        {
-          "title": "So Hungry.",
-          "price": "",
-          "items": [
-            {
-              "name": "Christmas ham 1pile/portion, extra 3€/pile",
-              "diets": "G, L, M"
-            },
-            {
-              "name": "Roasted potatoes",
-              "diets": "G, L, M, Veg"
+              "name": "Sesame roasted salmon",
+              "diets": "A, G, L, M"
             }
           ]
         },
@@ -57,8 +43,12 @@
           "price": "",
           "items": [
             {
-              "name": "Italian minced meat and cappeli pasta",
-              "diets": "*, A, L, VS"
+              "name": "Chicken stew Burgundy",
+              "diets": "*, A, G, ILM, L, M, VS"
+            },
+            {
+              "name": "Rice",
+              "diets": "*, G, L, M, Veg"
             }
           ]
         },
@@ -67,8 +57,26 @@
           "price": "",
           "items": [
             {
-              "name": "Chiken nugets 7pc/portion, extra 0,70€/pc",
-              "diets": "A, L, M"
+              "name": "Fish patties 4pc/portion 0,70€/extra pc",
+              "diets": "*, A, G, ILM, L, M"
+            },
+            {
+              "name": "Chive yoghurt",
+              "diets": "*, A, G, ILM, L"
+            },
+            {
+              "name": "Roasted potatoes",
+              "diets": "*, G, ILM, L, M, Veg"
+            }
+          ]
+        },
+        {
+          "title": "So Sweet.",
+          "price": "1.15",
+          "items": [
+            {
+              "name": "Vanilla mousse and currant",
+              "diets": "A, L"
             }
           ]
         },
@@ -77,16 +85,16 @@
           "price": "",
           "items": [
             {
-              "name": "Briossi BRG Spicy Pulled Pork",
-              "diets": "A, L, VS"
+              "name": "Apple-coated tender pork",
+              "diets": "A, L, M"
             },
             {
-              "name": "Country potato chips",
+              "name": "Roasted cheese potato with chili mayonnaise and coriander",
+              "diets": "A, L"
+            },
+            {
+              "name": "Vegetables of the season",
               "diets": "G, L, M, Veg"
-            },
-            {
-              "name": "BBQ mayonnaise",
-              "diets": "A, G, L, M, VS"
             }
           ]
         },
@@ -95,8 +103,8 @@
           "price": "",
           "items": [
             {
-              "name": "Sesame roasted salmon salad",
-              "diets": "A, G, L, M"
+              "name": "Greek style salad with salad cheese, olive and tomato",
+              "diets": "A, G, L"
             }
           ]
         },
@@ -105,8 +113,8 @@
           "price": "",
           "items": [
             {
-              "name": "Chicken Banh Mi",
-              "diets": "A, L, VS"
+              "name": "Ciabatta with tuna",
+              "diets": "A, L"
             }
           ]
         }
@@ -119,7 +127,7 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Chickpea Tikka Masala with rice",
+              "name": "Bean and Nut Tagine and Wholegrain Oats",
               "diets": "G, M"
             }
           ]
@@ -129,7 +137,7 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Salmon fish cakes (8 pcs/portion, extra €0.50 each), sauce and potatoes",
+              "name": "Sausage Stroganoff with Mashed Potatoes",
               "diets": "G, L"
             }
           ]
@@ -139,7 +147,7 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Chicken, potato and nacho bake",
+              "name": "Lyonnaise Chicken (2 pcs./portion, EXTRA €1.50) with Rice",
               "diets": "G, L"
             }
           ]
@@ -149,7 +157,7 @@
           "price": "3,10 € / 6,60 € / 8,50 €",
           "items": [
             {
-              "name": "Broccoli soup and 2 × napas",
+              "name": "Ginger and Carrot Purée Soup ja 2 x napas",
               "diets": "G, M"
             }
           ]
@@ -169,8 +177,8 @@
           "price": "5,90 € / 8,80 € / 10,40 €",
           "items": [
             {
-              "name": "Halloumi Burger and French fries",
-              "diets": "L"
+              "name": "Bacon Burger and Fries",
+              "diets": "M"
             }
           ]
         },
@@ -179,8 +187,8 @@
           "price": "5,90 € / 8,80 € / 10,40 €",
           "items": [
             {
-              "name": "Korean-style hot dog with French fries",
-              "diets": "M"
+              "name": "Grilled Chicken Breast with Choron Sauce, Honey-Roasted Vegetables and French Fries",
+              "diets": "G, L"
             }
           ]
         },
@@ -189,7 +197,7 @@
           "price": "3,10 € / 5,50 €",
           "items": [
             {
-              "name": "Feta-Tzatziki or Sweet Chili Tofu baguette from Bitti",
+              "name": "Ham&mettwurst or roast biif baguette from Bitti",
               "diets": "M"
             }
           ]
@@ -199,8 +207,18 @@
           "price": "3,10 € / 5,90 €",
           "items": [
             {
-              "name": "Smoked salmon salad from Bitti",
-              "diets": "G, M"
+              "name": "Chicken Caesar Salad from Bitti",
+              "diets": "G, L"
+            }
+          ]
+        },
+        {
+          "title": "Jälkiruoka",
+          "price": "1,30 €",
+          "items": [
+            {
+              "name": "Mango Smoothie",
+              "diets": "G, L"
             }
           ]
         }
