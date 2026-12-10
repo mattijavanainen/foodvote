@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "updated": "2026-12-09T18:44:51.897Z",
+  "date": "2026-12-10",
+  "updated": "2026-12-10T20:41:12.081Z",
   "restaurants": {
     "reaktori": {
       "sections": [
@@ -9,16 +9,8 @@
           "price": "",
           "items": [
             {
-              "name": "Rootvegetable rissoles 5pc/portion 0,50€/extra pc (Vegan option is carrot and quinoa rissoles)",
-              "diets": "*, A, G, ILM, L, M"
-            },
-            {
-              "name": "Tzatsiki yoghurt",
-              "diets": "*, A, G, ILM, L, VS"
-            },
-            {
-              "name": "Mashed potatoes (Vegan option is potatoes)",
-              "diets": "*, A, G, ILM, L"
+              "name": "Mifu Margherita and penne pasta (gluten free and vegan option is Mexican vegetable patties)",
+              "diets": "A, L, VS"
             }
           ]
         },
@@ -27,7 +19,7 @@
           "price": "",
           "items": [
             {
-              "name": "Pureed potato and leek soup and parsley",
+              "name": "Mushroom soup",
               "diets": "*, A, G, ILM, L"
             }
           ]
@@ -37,7 +29,7 @@
           "price": "",
           "items": [
             {
-              "name": "Salad cheese",
+              "name": "Feta cheese",
               "diets": "A, G, L"
             }
           ]
@@ -47,12 +39,12 @@
           "price": "",
           "items": [
             {
-              "name": "Chili-flavoured pork stew",
-              "diets": "*, A, G, L, M, VS"
+              "name": "Chicken in blue cheese sauce",
+              "diets": "*, A, G, ILM, L"
             },
             {
-              "name": "Mashed potatoes",
-              "diets": "*, A, G, ILM, L"
+              "name": "Organic whole grain pasta",
+              "diets": "*, A, ILM, L, M, Veg"
             }
           ]
         },
@@ -61,16 +53,12 @@
           "price": "",
           "items": [
             {
-              "name": "Crispy herb fish 2pc/portion 1,50€/extra pc",
-              "diets": "*, A, ILM, L, M, VS"
+              "name": "Meatballs with pepper sauce 6pc/portion, extra 0,50€/pc",
+              "diets": "*, A, L"
             },
             {
-              "name": "Tzatsiki yoghurt",
-              "diets": "*, A, G, ILM, L, VS"
-            },
-            {
-              "name": "Mashed potatoes",
-              "diets": "*, A, G, ILM, L"
+              "name": "Roasted potatoes",
+              "diets": "*, G, ILM, L, M, Veg"
             }
           ]
         },
@@ -79,8 +67,8 @@
           "price": "1.15",
           "items": [
             {
-              "name": "Chocolate mousse and roasted white chocolate",
-              "diets": "A, G"
+              "name": "Cheesecake with strawberry mousse",
+              "diets": "A"
             }
           ]
         },
@@ -97,12 +85,12 @@
               "diets": "A, G, ILM, L"
             },
             {
-              "name": "Vegetables of the season",
-              "diets": "G, L, M, Veg"
+              "name": "Mashed potatoes with Dijon",
+              "diets": "*, A, G, ILM, L"
             },
             {
-              "name": "Mashed potatoes with Dijon",
-              "diets": "*, A, G, L"
+              "name": "Vegetables of the season",
+              "diets": "G, L, M, Veg"
             }
           ]
         },
@@ -135,7 +123,7 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Vegan Christmas Lunch: Lentil Falafel Loaf(2 pc/portion), Beetroot Crème and Sweet Potato-Pecan Casserole",
+              "name": "Lentil Falafel Patties, Beetroot Crème and Sweet Potato-Pecan Bake",
               "diets": "G, M"
             }
           ]
@@ -145,38 +133,18 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Hertsi's Christmas Lunch: Ham, Peas and Plum, Mustard sauce, Carrot-, Swede-, and Potato Casserole",
+              "name": "Marry Me Chicken Pasta",
               "diets": "L"
             }
           ]
         },
         {
-          "title": "Lisäke",
-          "price": "3,10 € / 5,90 €",
+          "title": "Lounas 2 Uni",
+          "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Christmas rice porridge with cinnamon sugar or plum soup",
-              "diets": "G, L"
-            }
-          ]
-        },
-        {
-          "title": "Lounassalaatti",
-          "price": "3,10 € / 5,90 €",
-          "items": [
-            {
-              "name": "Chicken Caesar or Goat Cheese-Beetroot salad from Bitti",
-              "diets": "G, L"
-            }
-          ]
-        },
-        {
-          "title": "Lounaspatonki",
-          "price": "3,10 € / 5,50 €",
-          "items": [
-            {
-              "name": "Baguette selection may vary throughout the day.",
-              "diets": ""
+              "name": "Feta tortillas (2 pcs/portion, extra €1) with chili rice and Pico de Gallo salsa",
+              "diets": "L"
             }
           ]
         },
@@ -185,7 +153,57 @@
           "price": "3,10 € / 6,60 € / 8,50 €",
           "items": [
             {
-              "name": "Broiler Caesar salaatti Bitistä",
+              "name": "Broccoli Purée Soup and 2 x napas",
+              "diets": "G, M"
+            }
+          ]
+        },
+        {
+          "title": "Lisäke",
+          "price": "3,10 € / 5,90 €",
+          "items": [
+            {
+              "name": "Christmas Rice Porridge from Hot Kitchen",
+              "diets": "G, L"
+            }
+          ]
+        },
+        {
+          "title": "Lautasannos 1 Uni",
+          "price": "5,90 € / 8,80 € / 10,40 €",
+          "items": [
+            {
+              "name": "Chicken Burger with Sweet Potato Fries",
+              "diets": ""
+            }
+          ]
+        },
+        {
+          "title": "Lautasannos 2 Uni",
+          "price": "5,90 € / 8,80 € / 10,40 €",
+          "items": [
+            {
+              "name": "Slow-Cooked Pork Cheek, Red Wine Sauce and Sweet Potato Fries",
+              "diets": "G, M"
+            }
+          ]
+        },
+        {
+          "title": "Lounaspatonki",
+          "price": "3,10 € / 5,50 €",
+          "items": [
+            {
+              "name": "Baguette selection may vary throughout the day",
+              "diets": "L"
+            }
+          ]
+        },
+        {
+          "title": "Lounassalaatti",
+          "price": "3,10 € / 5,90 €",
+          "items": [
+            {
+              "name": "Vuohenjuusto-punajuurisalaatti Bitistä",
               "diets": ""
             }
           ]
@@ -195,8 +213,8 @@
           "price": "1,30 €",
           "items": [
             {
-              "name": "Gingerbread Banoffee",
-              "diets": "L"
+              "name": "Caramel Quark",
+              "diets": "G, L"
             }
           ]
         }
