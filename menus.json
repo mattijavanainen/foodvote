@@ -1,16 +1,24 @@
 {
-  "date": "2026-12-10",
-  "updated": "2026-12-10T20:41:12.081Z",
+  "date": "2026-12-11",
+  "updated": "2026-12-11T21:48:15.137Z",
   "restaurants": {
     "reaktori": {
       "sections": [
         {
-          "title": "So Green.",
+          "title": "So Vegan.",
           "price": "",
           "items": [
             {
-              "name": "Mifu Margherita and penne pasta (gluten free and vegan option is Mexican vegetable patties)",
-              "diets": "A, L, VS"
+              "name": "Mexican veggie patties 2pc/portion 1,50€/extra pc",
+              "diets": "G, ILM, L, M, Veg"
+            },
+            {
+              "name": "Sriracha ghurt",
+              "diets": "*, A, G, L, M, Veg"
+            },
+            {
+              "name": "Roasted potatoes",
+              "diets": "*, G, ILM, L, M, Veg"
             }
           ]
         },
@@ -19,7 +27,7 @@
           "price": "",
           "items": [
             {
-              "name": "Mushroom soup",
+              "name": "Pureed potato and leek soup",
               "diets": "*, A, G, ILM, L"
             }
           ]
@@ -29,7 +37,7 @@
           "price": "",
           "items": [
             {
-              "name": "Feta cheese",
+              "name": "Salad cheese",
               "diets": "A, G, L"
             }
           ]
@@ -39,8 +47,8 @@
           "price": "",
           "items": [
             {
-              "name": "Chicken in blue cheese sauce",
-              "diets": "*, A, G, ILM, L"
+              "name": "Rainbow trout and saithe in tomato sauce",
+              "diets": "*, A, G, L, VS"
             },
             {
               "name": "Organic whole grain pasta",
@@ -49,16 +57,12 @@
           ]
         },
         {
-          "title": "So Tasty.",
+          "title": "So Hungry.",
           "price": "",
           "items": [
             {
-              "name": "Meatballs with pepper sauce 6pc/portion, extra 0,50€/pc",
-              "diets": "*, A, L"
-            },
-            {
-              "name": "Roasted potatoes",
-              "diets": "*, G, ILM, L, M, Veg"
+              "name": "Wheat tortilla with Smoked pepper flavored kebab filling 1pc/portion 2,50€/extra pc",
+              "diets": "A, L, M"
             }
           ]
         },
@@ -67,8 +71,8 @@
           "price": "1.15",
           "items": [
             {
-              "name": "Cheesecake with strawberry mousse",
-              "diets": "A"
+              "name": "Date and coconut pie",
+              "diets": "A, L"
             }
           ]
         },
@@ -123,7 +127,7 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Lentil Falafel Patties, Beetroot Crème and Sweet Potato-Pecan Bake",
+              "name": "Chili-Roasted Butternut Squash with Beans Rice, Hummus and Roasted Peanuts",
               "diets": "G, M"
             }
           ]
@@ -133,8 +137,8 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Marry Me Chicken Pasta",
-              "diets": "L"
+              "name": "Cod with Mustard-Lemon Sauce (1 pc./person, EXTRA €2.50) and Mashed Potatoes",
+              "diets": "G, L"
             }
           ]
         },
@@ -143,7 +147,7 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Feta tortillas (2 pcs/portion, extra €1) with chili rice and Pico de Gallo salsa",
+              "name": "Chicken Mac and Cheese",
               "diets": "L"
             }
           ]
@@ -153,18 +157,8 @@
           "price": "3,10 € / 6,60 € / 8,50 €",
           "items": [
             {
-              "name": "Broccoli Purée Soup and 2 x napas",
+              "name": "Root Vegetable Purée Soup and 2 x napas",
               "diets": "G, M"
-            }
-          ]
-        },
-        {
-          "title": "Lisäke",
-          "price": "3,10 € / 5,90 €",
-          "items": [
-            {
-              "name": "Christmas Rice Porridge from Hot Kitchen",
-              "diets": "G, L"
             }
           ]
         },
@@ -173,8 +167,8 @@
           "price": "5,90 € / 8,80 € / 10,40 €",
           "items": [
             {
-              "name": "Chicken Burger with Sweet Potato Fries",
-              "diets": ""
+              "name": "Baked Potato with Shrimp Filling",
+              "diets": "G, L"
             }
           ]
         },
@@ -183,8 +177,8 @@
           "price": "5,90 € / 8,80 € / 10,40 €",
           "items": [
             {
-              "name": "Slow-Cooked Pork Cheek, Red Wine Sauce and Sweet Potato Fries",
-              "diets": "G, M"
+              "name": "Cheese burger and fries",
+              "diets": "L"
             }
           ]
         },
@@ -193,8 +187,8 @@
           "price": "3,10 € / 5,50 €",
           "items": [
             {
-              "name": "Baguette selection may vary throughout the day",
-              "diets": "L"
+              "name": "Porsaanliha-BBQ-patonki",
+              "diets": "M"
             }
           ]
         },
@@ -213,7 +207,7 @@
           "price": "1,30 €",
           "items": [
             {
-              "name": "Caramel Quark",
+              "name": "Caramel quark",
               "diets": "G, L"
             }
           ]
