@@ -1,20 +1,16 @@
 {
-  "date": "2026-12-15",
-  "updated": "2026-12-14T22:08:29.019Z",
+  "date": "2026-12-16",
+  "updated": "2026-12-16T00:57:35.943Z",
   "restaurants": {
     "reaktori": {
       "sections": [
         {
-          "title": "So Green.",
+          "title": "So Vegan.",
           "price": "",
           "items": [
             {
-              "name": "Paneer Koseli baked cheese sauce",
-              "diets": "*, A, G, ILM, L, VS"
-            },
-            {
-              "name": "Rice",
-              "diets": "*, G, L, M, Veg"
+              "name": "Vegetable bolognaise and pasta casserole",
+              "diets": "*, A, ILM, L, M, Veg, vs"
             }
           ]
         },
@@ -23,18 +19,8 @@
           "price": "",
           "items": [
             {
-              "name": "Pureed broccoli soup",
-              "diets": "*, A, G, ILM, L, M, Veg"
-            }
-          ]
-        },
-        {
-          "title": "So Fresh. (Protein for salad lunch)",
-          "price": "",
-          "items": [
-            {
-              "name": "Pesto-marinated mozzarella",
-              "diets": "A, G, L, VS"
+              "name": "Gardener's pureed root vegetable soup",
+              "diets": "*, A, L, M, Veg"
             }
           ]
         },
@@ -43,26 +29,30 @@
           "price": "",
           "items": [
             {
-              "name": "Rice",
-              "diets": "*, G, L, M, Veg"
+              "name": "Pork in blue cheese sauce",
+              "diets": "*, A, G, ILM, L"
             },
             {
-              "name": "Spicy chicken stew - Chicken stew Mexicali",
-              "diets": "*, A, ILM, L, M, VS"
+              "name": "Roasted potatoes",
+              "diets": "*, G, ILM, L, M, Veg"
             }
           ]
         },
         {
-          "title": "So Tasty.",
+          "title": "So Hungry.",
           "price": "",
           "items": [
             {
-              "name": "Baked sausage gratinated with bacon and onions",
-              "diets": "A, G, L"
+              "name": "Fisherman's fish rissoles",
+              "diets": ""
             },
             {
-              "name": "Mashed potatoes with Dijon",
-              "diets": "*, A, G, ILM, L"
+              "name": "Roasted potatoes",
+              "diets": "*, G, ILM, L, M, Veg"
+            },
+            {
+              "name": "Herb mayonnaise",
+              "diets": ""
             }
           ]
         },
@@ -71,8 +61,8 @@
           "price": "1.15",
           "items": [
             {
-              "name": "Gingerbread doughnut",
-              "diets": "A, L"
+              "name": "Mango lassi",
+              "diets": "A, G, L"
             }
           ]
         },
@@ -95,7 +85,7 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Soy and Peanut Ratatouille with Boiled Rice",
+              "name": "Sicilian Eggplant Stew with Potatoes",
               "diets": "G, M"
             }
           ]
@@ -105,8 +95,8 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Beef Stew in Sour Cream Sauce with Lingonberries and Boiled Potatoes",
-              "diets": "G, L"
+              "name": "Minced Meat Bolognese Sauce with Penne Pasta",
+              "diets": "M"
             }
           ]
         },
@@ -115,18 +105,8 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Chicken Noodle Wok Seoul",
-              "diets": "M"
-            }
-          ]
-        },
-        {
-          "title": "Lisäke",
-          "price": "3,10 € / 5,90 €",
-          "items": [
-            {
-              "name": "Hottis’ Festive Christmas Rice Porridge",
-              "diets": "G, L"
+              "name": "Ham and Bacon Hash",
+              "diets": "G, M"
             }
           ]
         },
@@ -135,8 +115,18 @@
           "price": "3,10 € / 6,60 € / 8,50 €",
           "items": [
             {
-              "name": "Tomato, Chili and Coriander Soup and 2 x Napas",
+              "name": "Spring Onion and Potato Purée Soup and 2 x Napas",
               "diets": "G, M"
+            }
+          ]
+        },
+        {
+          "title": "Lounaspatonki",
+          "price": "3,10 € / 5,50 €",
+          "items": [
+            {
+              "name": "Lunch Baguette from Café Bitti",
+              "diets": "G"
             }
           ]
         },
@@ -151,42 +141,12 @@
           ]
         },
         {
-          "title": "Lautasannos 1 Uni",
-          "price": "5,90 € / 8,80 € / 10,40 €",
-          "items": [
-            {
-              "name": "Blue Cheese Burger with French Fries",
-              "diets": "L"
-            }
-          ]
-        },
-        {
-          "title": "Lautasannos 2 Uni",
-          "price": "5,90 € / 8,80 € / 10,40 €",
-          "items": [
-            {
-              "name": "Grilled Chicken Breast with Choron Sauce, Honey-Roasted Vegetables and French Fries",
-              "diets": "G, L"
-            }
-          ]
-        },
-        {
-          "title": "Lounaspatonki",
-          "price": "3,10 € / 5,50 €",
-          "items": [
-            {
-              "name": "Lunch Baguette from Café Bitti",
-              "diets": "M"
-            }
-          ]
-        },
-        {
           "title": "Jälkiruoka",
           "price": "1,30 €",
           "items": [
             {
-              "name": "Peach Yogurt",
-              "diets": "G, L"
+              "name": "Gingerbread Cheesecake in a Glass",
+              "diets": "L"
             }
           ]
         }
