@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated": "2026-12-16T00:57:35.943Z",
+  "updated": "2026-12-16T15:51:55.780Z",
   "restaurants": {
     "reaktori": {
       "sections": [
@@ -9,8 +9,8 @@
           "price": "",
           "items": [
             {
-              "name": "Vegetable bolognaise and pasta casserole",
-              "diets": "*, A, ILM, L, M, Veg, vs"
+              "name": "Vegetable bolognaise and pasta casserole (gluten free option is carrot and quinoa rissoles)",
+              "diets": "*, A, ILM, L, M, Veg, VS"
             }
           ]
         },
@@ -25,11 +25,21 @@
           ]
         },
         {
+          "title": "So Fresh. (Protein for salad lunch)",
+          "price": "",
+          "items": [
+            {
+              "name": "Salad cheese",
+              "diets": "A, G, L"
+            }
+          ]
+        },
+        {
           "title": "So Good.",
           "price": "",
           "items": [
             {
-              "name": "Pork in blue cheese sauce",
+              "name": "Chicken and pork in blue cheese sauce",
               "diets": "*, A, G, ILM, L"
             },
             {
@@ -43,16 +53,16 @@
           "price": "",
           "items": [
             {
-              "name": "Fisherman's fish rissoles",
-              "diets": ""
+              "name": "Fisherman's fish rissoles 6pc/portion, extra 0,50€/pc",
+              "diets": "A, G, L, M"
+            },
+            {
+              "name": "Basil mayonnaise",
+              "diets": "A, G, L, M"
             },
             {
               "name": "Roasted potatoes",
               "diets": "*, G, ILM, L, M, Veg"
-            },
-            {
-              "name": "Herb mayonnaise",
-              "diets": ""
             }
           ]
         },
@@ -61,8 +71,8 @@
           "price": "1.15",
           "items": [
             {
-              "name": "Mango lassi",
-              "diets": "A, G, L"
+              "name": "Plum and quark dessert",
+              "diets": "A, L"
             }
           ]
         },
@@ -115,7 +125,7 @@
           "price": "3,10 € / 6,60 € / 8,50 €",
           "items": [
             {
-              "name": "Spring Onion and Potato Purée Soup and 2 x Napas",
+              "name": "Spring Onion and Potato Purée Soup and 2 x napas",
               "diets": "G, M"
             }
           ]
@@ -125,8 +135,8 @@
           "price": "3,10 € / 5,50 €",
           "items": [
             {
-              "name": "Lunch Baguette from Café Bitti",
-              "diets": "G"
+              "name": "Venison or Basil-Tofu Lunch Baguette from Café Bitti",
+              "diets": "L"
             }
           ]
         },
@@ -135,7 +145,7 @@
           "price": "3,10 € / 5,90 €",
           "items": [
             {
-              "name": "Takeaway Salad from Café Bitti",
+              "name": "Chicken-Taco Takeaway Salad from Café Bitti",
               "diets": "G, M"
             }
           ]
