@@ -1,26 +1,30 @@
 {
-  "date": "2026-12-16",
-  "updated": "2026-12-16T15:51:55.780Z",
+  "date": "2026-12-17",
+  "updated": "2026-12-17T11:30:19.288Z",
   "restaurants": {
     "reaktori": {
       "sections": [
         {
-          "title": "So Vegan.",
+          "title": "So Green.",
           "price": "",
           "items": [
             {
-              "name": "Vegetable bolognaise and pasta casserole (gluten free option is carrot and quinoa rissoles)",
-              "diets": "*, A, ILM, L, M, Veg, VS"
+              "name": "Feta cheese in spinach sauce",
+              "diets": "*, A, G, L"
+            },
+            {
+              "name": "Rice",
+              "diets": "*, G, L, M, Veg"
             }
           ]
         },
         {
-          "title": "So Vegan Soup.",
+          "title": "So Green Soup.",
           "price": "",
           "items": [
             {
-              "name": "Gardener's pureed root vegetable soup",
-              "diets": "*, A, L, M, Veg"
+              "name": "Corn soup",
+              "diets": "*, A, ILM, L"
             }
           ]
         },
@@ -29,8 +33,8 @@
           "price": "",
           "items": [
             {
-              "name": "Salad cheese",
-              "diets": "A, G, L"
+              "name": "Jerk chicken",
+              "diets": "A, G, L, M, VS"
             }
           ]
         },
@@ -39,12 +43,8 @@
           "price": "",
           "items": [
             {
-              "name": "Chicken and pork in blue cheese sauce",
-              "diets": "*, A, G, ILM, L"
-            },
-            {
-              "name": "Roasted potatoes",
-              "diets": "*, G, ILM, L, M, Veg"
+              "name": "Minced meat and pasta casserole",
+              "diets": "*, A, L"
             }
           ]
         },
@@ -53,16 +53,12 @@
           "price": "",
           "items": [
             {
-              "name": "Fisherman's fish rissoles 6pc/portion, extra 0,50€/pc",
-              "diets": "A, G, L, M"
+              "name": "Tandoori chicken in yogurt sauce",
+              "diets": "*, A, G, L"
             },
             {
-              "name": "Basil mayonnaise",
-              "diets": "A, G, L, M"
-            },
-            {
-              "name": "Roasted potatoes",
-              "diets": "*, G, ILM, L, M, Veg"
+              "name": "Rice",
+              "diets": "*, G, L, M, Veg"
             }
           ]
         },
@@ -71,7 +67,7 @@
           "price": "1.15",
           "items": [
             {
-              "name": "Plum and quark dessert",
+              "name": "Gingerbread doughnut",
               "diets": "A, L"
             }
           ]
@@ -81,8 +77,8 @@
           "price": "",
           "items": [
             {
-              "name": "Ciabatta kimchi & lime and ginger roasted tofu",
-              "diets": "A, L, Veg, VS"
+              "name": "Chorizo focaccia",
+              "diets": "A, VL"
             }
           ]
         }
@@ -95,7 +91,7 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Sicilian Eggplant Stew with Potatoes",
+              "name": "Butter Tofu with Rice",
               "diets": "G, M"
             }
           ]
@@ -105,8 +101,8 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Minced Meat Bolognese Sauce with Penne Pasta",
-              "diets": "M"
+              "name": "Pesto-Crusted Pollock (1 pc/portion) with Sour Cream Sauce and Potatoes",
+              "diets": "G, L"
             }
           ]
         },
@@ -115,8 +111,18 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Ham and Bacon Hash",
-              "diets": "G, M"
+              "name": "Kebab and Potato Casserole with Jalapeños",
+              "diets": "L"
+            }
+          ]
+        },
+        {
+          "title": "Lisäke",
+          "price": "3,10 € / 5,90 €",
+          "items": [
+            {
+              "name": "Hottis’ Festive Christmas Rice Porridge",
+              "diets": "G, L"
             }
           ]
         },
@@ -125,7 +131,7 @@
           "price": "3,10 € / 6,60 € / 8,50 €",
           "items": [
             {
-              "name": "Spring Onion and Potato Purée Soup and 2 x napas",
+              "name": "Indian Vegetable Soup and 2 x Napas",
               "diets": "G, M"
             }
           ]
@@ -135,7 +141,7 @@
           "price": "3,10 € / 5,50 €",
           "items": [
             {
-              "name": "Venison or Basil-Tofu Lunch Baguette from Café Bitti",
+              "name": "Lunch Baguette from Café Bitti",
               "diets": "L"
             }
           ]
@@ -145,8 +151,8 @@
           "price": "3,10 € / 5,90 €",
           "items": [
             {
-              "name": "Chicken-Taco Takeaway Salad from Café Bitti",
-              "diets": "G, M"
+              "name": "Takeaway Salad from Café Bitti",
+              "diets": "L"
             }
           ]
         },
