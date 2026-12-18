@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17",
-  "updated": "2026-12-17T11:30:19.288Z",
+  "date": "2026-12-18",
+  "updated": "2026-12-18T11:00:23.663Z",
   "restaurants": {
     "reaktori": {
       "sections": [
@@ -9,22 +9,26 @@
           "price": "",
           "items": [
             {
-              "name": "Feta cheese in spinach sauce",
-              "diets": "*, A, G, L"
+              "name": "Spinach crêpes 3pc/portion, extra 0,90€/pc (gluten free and vegan option available)",
+              "diets": "*, A, ILM, L"
             },
             {
-              "name": "Rice",
-              "diets": "*, G, L, M, Veg"
+              "name": "Preserved lingonberry",
+              "diets": "G, L, M, Veg"
+            },
+            {
+              "name": "Mashed potatoes",
+              "diets": "*, A, G, ILM, L"
             }
           ]
         },
         {
-          "title": "So Green Soup.",
+          "title": "So Vegan Soup.",
           "price": "",
           "items": [
             {
-              "name": "Corn soup",
-              "diets": "*, A, ILM, L"
+              "name": "Tomato and bean soup",
+              "diets": "*, A, ILM, L, M, Veg, VS"
             }
           ]
         },
@@ -43,18 +47,8 @@
           "price": "",
           "items": [
             {
-              "name": "Minced meat and pasta casserole",
-              "diets": "*, A, L"
-            }
-          ]
-        },
-        {
-          "title": "So Hungry.",
-          "price": "",
-          "items": [
-            {
-              "name": "Tandoori chicken in yogurt sauce",
-              "diets": "*, A, G, L"
+              "name": "Kebab in Chinese soy sauce",
+              "diets": "*, A, G, L, M"
             },
             {
               "name": "Rice",
@@ -63,12 +57,22 @@
           ]
         },
         {
+          "title": "So Tasty.",
+          "price": "",
+          "items": [
+            {
+              "name": "Pepperoni pan pizza and grilled bell pepper 1pc/portion, extra 3€/pc",
+              "diets": "A, L"
+            }
+          ]
+        },
+        {
           "title": "So Sweet.",
           "price": "1.15",
           "items": [
             {
-              "name": "Gingerbread doughnut",
-              "diets": "A, L"
+              "name": "Banana curd dessert",
+              "diets": "A, G, L"
             }
           ]
         },
@@ -91,7 +95,7 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Butter Tofu with Rice",
+              "name": "Soy and Cabbage Casserole with Lingonberry Mash and Potatoes",
               "diets": "G, M"
             }
           ]
@@ -101,8 +105,8 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Pesto-Crusted Pollock (1 pc/portion) with Sour Cream Sauce and Potatoes",
-              "diets": "G, L"
+              "name": "Chicken Lasagnette",
+              "diets": "L"
             }
           ]
         },
@@ -111,8 +115,8 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Kebab and Potato Casserole with Jalapeños",
-              "diets": "L"
+              "name": "Minced Meat Patties (2 pcs/portion) with BBQ Mayo and Potatoes",
+              "diets": "M"
             }
           ]
         },
@@ -131,7 +135,7 @@
           "price": "3,10 € / 6,60 € / 8,50 €",
           "items": [
             {
-              "name": "Indian Vegetable Soup and 2 x Napas",
+              "name": "Cauliflower Soup and 2 x Napas",
               "diets": "G, M"
             }
           ]
@@ -142,7 +146,7 @@
           "items": [
             {
               "name": "Lunch Baguette from Café Bitti",
-              "diets": "L"
+              "diets": "M"
             }
           ]
         },
@@ -161,8 +165,8 @@
           "price": "1,30 €",
           "items": [
             {
-              "name": "Gingerbread Cheesecake in a Glass",
-              "diets": "L"
+              "name": "Fruit salad",
+              "diets": "G, M"
             }
           ]
         }
