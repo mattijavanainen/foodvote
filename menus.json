@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "updated": "2026-12-18T11:00:23.663Z",
+  "date": "2026-12-21",
+  "updated": "2026-12-21T12:46:06.431Z",
   "restaurants": {
     "reaktori": {
       "sections": [
@@ -9,80 +9,34 @@
           "price": "",
           "items": [
             {
-              "name": "Spinach crêpes 3pc/portion, extra 0,90€/pc (gluten free and vegan option available)",
-              "diets": "*, A, ILM, L"
+              "name": "Beetroot rissoles",
+              "diets": "G, L, M, VEG"
             },
             {
-              "name": "Preserved lingonberry",
-              "diets": "G, L, M, Veg"
+              "name": "Potatoes",
+              "diets": "G, L, M, VEG"
             },
             {
-              "name": "Mashed potatoes",
-              "diets": "*, A, G, ILM, L"
+              "name": "Soygurt with parsley and lemon",
+              "diets": "A, G, L, M, VEG"
             }
           ]
         },
         {
-          "title": "So Vegan Soup.",
+          "title": "So Hungry.",
           "price": "",
           "items": [
             {
-              "name": "Tomato and bean soup",
-              "diets": "*, A, ILM, L, M, Veg, VS"
-            }
-          ]
-        },
-        {
-          "title": "So Fresh. (Protein for salad lunch)",
-          "price": "",
-          "items": [
-            {
-              "name": "Jerk chicken",
-              "diets": "A, G, L, M, VS"
-            }
-          ]
-        },
-        {
-          "title": "So Good.",
-          "price": "",
-          "items": [
-            {
-              "name": "Kebab in Chinese soy sauce",
-              "diets": "*, A, G, L, M"
+              "name": "Chicken nuggets",
+              "diets": "A, L, M"
             },
             {
-              "name": "Rice",
-              "diets": "*, G, L, M, Veg"
-            }
-          ]
-        },
-        {
-          "title": "So Tasty.",
-          "price": "",
-          "items": [
+              "name": "Potatoes",
+              "diets": "G, L, M, VEG"
+            },
             {
-              "name": "Pepperoni pan pizza and grilled bell pepper 1pc/portion, extra 3€/pc",
-              "diets": "A, L"
-            }
-          ]
-        },
-        {
-          "title": "So Sweet.",
-          "price": "1.15",
-          "items": [
-            {
-              "name": "Banana curd dessert",
+              "name": "Curry mayonnaise",
               "diets": "A, G, L"
-            }
-          ]
-        },
-        {
-          "title": "So Bread. (Break Cafe)",
-          "price": "",
-          "items": [
-            {
-              "name": "Chorizo focaccia",
-              "diets": "A, VL"
             }
           ]
         }
@@ -95,18 +49,8 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Soy and Cabbage Casserole with Lingonberry Mash and Potatoes",
-              "diets": "G, M"
-            }
-          ]
-        },
-        {
-          "title": "Lounas Uni 1",
-          "price": "3,10 € / 6,60 € / 9,60 €",
-          "items": [
-            {
-              "name": "Chicken Lasagnette",
-              "diets": "L"
+              "name": "Vebab in Jalapeño-Tomato Sauce with Rice",
+              "diets": "M"
             }
           ]
         },
@@ -115,18 +59,8 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Minced Meat Patties (2 pcs/portion) with BBQ Mayo and Potatoes",
+              "name": "Chicken Nuggets (7 pcs/portion, EXTRA 1€/4pcs.) with Sriracha Mayonnaise and Roasted Potatoes",
               "diets": "M"
-            }
-          ]
-        },
-        {
-          "title": "Lisäke",
-          "price": "3,10 € / 5,90 €",
-          "items": [
-            {
-              "name": "Hottis’ Festive Christmas Rice Porridge",
-              "diets": "G, L"
             }
           ]
         },
@@ -135,28 +69,8 @@
           "price": "3,10 € / 6,60 € / 8,50 €",
           "items": [
             {
-              "name": "Cauliflower Soup and 2 x Napas",
+              "name": "Roasted Bell Pepper Soup and 2 x Napas",
               "diets": "G, M"
-            }
-          ]
-        },
-        {
-          "title": "Lounaspatonki",
-          "price": "3,10 € / 5,50 €",
-          "items": [
-            {
-              "name": "Lunch Baguette from Café Bitti",
-              "diets": "M"
-            }
-          ]
-        },
-        {
-          "title": "Lounassalaatti",
-          "price": "3,10 € / 5,90 €",
-          "items": [
-            {
-              "name": "Takeaway Salad from Café Bitti",
-              "diets": "L"
             }
           ]
         },
@@ -165,8 +79,8 @@
           "price": "1,30 €",
           "items": [
             {
-              "name": "Fruit salad",
-              "diets": "G, M"
+              "name": "Carrot cake",
+              "diets": "L"
             }
           ]
         }
