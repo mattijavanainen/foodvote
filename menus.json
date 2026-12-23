@@ -1,74 +1,12 @@
 {
-  "date": "2026-12-22",
-  "updated": "2026-12-22T12:28:54.682Z",
+  "date": "2026-12-23",
+  "updated": "2026-12-23T12:03:37.193Z",
   "restaurants": {
     "reaktori": {
-      "sections": [
-        {
-          "title": "So Vegan.",
-          "price": "",
-          "items": [
-            {
-              "name": "Soy and basil lasagnette (Gluten free option available)",
-              "diets": "*, A, ILM, L, M, Veg"
-            }
-          ]
-        },
-        {
-          "title": "So Good.",
-          "price": "",
-          "items": [
-            {
-              "name": "Creamy chicken and potato casserole",
-              "diets": "*, A, G, L"
-            }
-          ]
-        }
-      ]
+      "sections": []
     },
     "hertsi": {
-      "sections": [
-        {
-          "title": "Vegaani lounas",
-          "price": "3,10 € / 6,60 € / 9,60 €",
-          "items": [
-            {
-              "name": "Sweet Potato and Kale in Peanut Sauce with Roasted Potatoes",
-              "diets": "G, M"
-            }
-          ]
-        },
-        {
-          "title": "Lounas 2 Uni",
-          "price": "3,10 € / 6,60 € / 9,60 €",
-          "items": [
-            {
-              "name": "Fish Fingers (7 pcs/portion) with Tartaryoghurt and Potatoes",
-              "diets": "L"
-            }
-          ]
-        },
-        {
-          "title": "Keitto-vegaani",
-          "price": "3,10 € / 6,60 € / 8,50 €",
-          "items": [
-            {
-              "name": "Broccoli Purée Soup and 2 x Napas",
-              "diets": "G, M"
-            }
-          ]
-        },
-        {
-          "title": "Jälkiruoka",
-          "price": "1,30 €",
-          "items": [
-            {
-              "name": "Pear and Caramel Quark",
-              "diets": "G, VL"
-            }
-          ]
-        }
-      ]
+      "sections": []
     },
     "newton": {
       "sections": []
