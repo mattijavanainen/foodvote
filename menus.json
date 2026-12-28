@@ -1,12 +1,53 @@
 {
-  "date": "2026-12-25",
-  "updated": "2026-12-25T11:59:21.649Z",
+  "date": "2026-12-28",
+  "updated": "2026-12-28T13:59:10.857Z",
   "restaurants": {
     "reaktori": {
       "sections": []
     },
     "hertsi": {
-      "sections": []
+      "sections": [
+        {
+          "title": "Vegaani lounas",
+          "price": "3,10 € / 6,60 € / 9,60 €",
+          "items": [
+            {
+              "name": "Vegan Hash with Chili Mayonnaise",
+              "diets": "G, M"
+            }
+          ]
+        },
+        {
+          "title": "Lounas Uni 1",
+          "price": "3,10 € / 6,60 € / 9,60 €",
+          "items": [
+            {
+              "name": "Potato and ham Hash with a Fried Egg",
+              "diets": "G, M"
+            }
+          ]
+        },
+        {
+          "title": "Keitto-vegaani",
+          "price": "3,10 € / 6,60 € / 8,50 €",
+          "items": [
+            {
+              "name": "Broccoli Purée Soup and 2 x Napas",
+              "diets": "G, M"
+            }
+          ]
+        },
+        {
+          "title": "Jälkiruoka",
+          "price": "1,30 €",
+          "items": [
+            {
+              "name": "Carrot Cake",
+              "diets": "L"
+            }
+          ]
+        }
+      ]
     },
     "newton": {
       "sections": []
