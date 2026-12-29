@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "updated": "2026-12-28T13:59:10.857Z",
+  "date": "2026-12-29",
+  "updated": "2026-12-29T13:22:57.065Z",
   "restaurants": {
     "reaktori": {
       "sections": []
@@ -12,8 +12,8 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Vegan Hash with Chili Mayonnaise",
-              "diets": "G, M"
+              "name": "Sweet potato Patties (2 pcs/portion) EXTRA 1 € with chili-garlic mayonnaise and potato wedges",
+              "diets": "G, L, M"
             }
           ]
         },
@@ -22,8 +22,8 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Potato and ham Hash with a Fried Egg",
-              "diets": "G, M"
+              "name": "Chicken nuggets (7 pcs/portion) EXTRA 0,25 € with chili-garlic mayonnaise and potato wedges",
+              "diets": "M"
             }
           ]
         },
@@ -32,7 +32,7 @@
           "price": "3,10 € / 6,60 € / 8,50 €",
           "items": [
             {
-              "name": "Broccoli Purée Soup and 2 x Napas",
+              "name": "Sweet Potato Purée Soup and 2 x Napas",
               "diets": "G, M"
             }
           ]
@@ -42,8 +42,8 @@
           "price": "1,30 €",
           "items": [
             {
-              "name": "Carrot Cake",
-              "diets": "L"
+              "name": "Lingonberry-caramel quark",
+              "diets": "G, L"
             }
           ]
         }
