@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "updated": "2026-12-30T12:38:29.117Z",
+  "date": "2026-12-31",
+  "updated": "2026-12-31T12:55:23.197Z",
   "restaurants": {
     "reaktori": {
       "sections": []
@@ -12,8 +12,8 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Soy Balls (10) EXTRA 0,10 € with Lemon Soy Gurt Sauce and potatoes",
-              "diets": "G, M"
+              "name": "Vegetable Sticks (5) EXTRA 0,50 € with pickle mayonnaise and roasted potatoes",
+              "diets": "M"
             }
           ]
         },
@@ -22,8 +22,8 @@
           "price": "3,10 € / 6,60 € / 9,60 €",
           "items": [
             {
-              "name": "Salmon Balls (7) EXTRA 0,25 €, with Chive and Sauce and Potatoes",
-              "diets": "G, L"
+              "name": "Chicken Kiev (1 pc/portion) EXTRA 2,50 € with pickle mayonnaise and roasted potatoes",
+              "diets": "L"
             }
           ]
         },
@@ -32,7 +32,7 @@
           "price": "3,10 € / 6,60 € / 8,50 €",
           "items": [
             {
-              "name": "Tomato soup and 2 x Napas",
+              "name": "Black Salsify Purée Soup and 2 x Napas",
               "diets": "G, M"
             }
           ]
@@ -42,7 +42,7 @@
           "price": "1,30 €",
           "items": [
             {
-              "name": "Lingonberry-caramel quark",
+              "name": "Strawberry smoothie",
               "diets": "G, L"
             }
           ]
