@@ -1,53 +1,12 @@
 {
-  "date": "2026-12-31",
-  "updated": "2026-12-31T12:55:23.197Z",
+  "date": "2027-01-01",
+  "updated": "2027-01-01T13:28:12.181Z",
   "restaurants": {
     "reaktori": {
       "sections": []
     },
     "hertsi": {
-      "sections": [
-        {
-          "title": "Vegaani lounas",
-          "price": "3,10 € / 6,60 € / 9,60 €",
-          "items": [
-            {
-              "name": "Vegetable Sticks (5) EXTRA 0,50 € with pickle mayonnaise and roasted potatoes",
-              "diets": "M"
-            }
-          ]
-        },
-        {
-          "title": "Lounas Uni 1",
-          "price": "3,10 € / 6,60 € / 9,60 €",
-          "items": [
-            {
-              "name": "Chicken Kiev (1 pc/portion) EXTRA 2,50 € with pickle mayonnaise and roasted potatoes",
-              "diets": "L"
-            }
-          ]
-        },
-        {
-          "title": "Keitto-vegaani",
-          "price": "3,10 € / 6,60 € / 8,50 €",
-          "items": [
-            {
-              "name": "Black Salsify Purée Soup and 2 x Napas",
-              "diets": "G, M"
-            }
-          ]
-        },
-        {
-          "title": "Jälkiruoka",
-          "price": "1,30 €",
-          "items": [
-            {
-              "name": "Strawberry smoothie",
-              "diets": "G, L"
-            }
-          ]
-        }
-      ]
+      "sections": []
     },
     "newton": {
       "sections": []
